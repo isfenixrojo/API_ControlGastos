@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "vjLrXrD8M8ssPA/W6EfyEGF9dpSkdNuEr+3yJkJYI60=",
+  "Source": "API_ControlGastos",
+  "BasePath": "_content/API_ControlGastos",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
