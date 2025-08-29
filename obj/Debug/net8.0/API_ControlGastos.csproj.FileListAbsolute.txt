@@ -33,3 +33,4 @@ C:\Users\Isra\source\repos\C_Sharp\API_ControlGastos\bin\Debug\net8.0\Swashbuckl
 C:\Users\Isra\source\repos\C_Sharp\API_ControlGastos\obj\Debug\net8.0\API_ControlGastos.csproj.AssemblyReference.cache
 C:\Users\Isra\source\repos\C_Sharp\API_ControlGastos\obj\Debug\net8.0\API_ControlGastos.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\Isra\source\repos\C_Sharp\API_ControlGastos\obj\Debug\net8.0\API_Cont.E8597099.Up2Date
+C:\Users\Isra\source\repos\C_Sharp\API_ControlGastos\obj\Debug\net8.0\API_ControlGastos.sourcelink.json
